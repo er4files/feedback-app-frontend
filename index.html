@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feedback Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Feedback Form</h1>
+
+    <!-- Form Input -->
+    <form id="feedbackForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="comment" placeholder="Your Comment" rows="4" required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+
+    <!-- Daftar Feedback -->
+    <div class="feedback-list">
+      <h2>Submitted Feedback</h2>
+      <div id="feedbackItems"></div>
+    </div>
+  </div>
+
+  <!-- Modal Edit -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <h3>Edit Feedback</h3>
+      <textarea id="editComment" rows="4"></textarea>
+      <div class="modal-actions">
+        <button id="saveEdit">Save</button>
+        <button onclick="closeModal('editModal')">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Alert -->
+  <div id="alertModal" class="modal">
+    <div class="modal-content">
+      <p id="alertMessage"></p>
+      <div class="modal-actions">
+        <button onclick="closeModal('alertModal')">OK</button>
+      </div>
+    </div>
+  </div>
+    <!-- Modal Delete Confirmation -->
+  <div id="deleteModal" class="modal">
+    <div class="modal-content">
+      <h3>Yakin ingin menghapus feedback ini?</h3>
+      <div class="modal-actions">
+        <button id="confirmDelete">Ya, Hapus</button>
+        <button onclick="closeModal('deleteModal')">Batal</button>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
